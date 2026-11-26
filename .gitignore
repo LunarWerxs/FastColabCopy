@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 
-# Generated agent code map (local artifact; rebuild with ~/.claude/tools/codemap.py).
+# Generated agent code map (local artifact; rebuild with D:/NEWProjects/shared/claude-memory/home/tools/codemap.py).
 .claude/codemap/
 
 # This repo is PUBLIC, so agent memories never live in it - they belong in the private
